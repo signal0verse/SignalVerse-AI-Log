@@ -1,6 +1,6 @@
 # Independent Spot and Futures market modules
 
-Recorded at 2026-12-01 00:42 +0800.
+Recorded at 2026-12-01 01:12 +0800.
 
 ## Implementation
 
@@ -13,15 +13,15 @@ Recorded at 2026-12-01 00:42 +0800.
 ## Verification
 
 - 165 focused checks passed on the split implementation, including 11 isolation and routing tests. Transitive server bundles share only the listed account, logging, provider and input-validation infrastructure.
-- The final test fixture updates passed 193 runtime regression cases, 41 renewed market-isolation and funding cases, and 47 native scanner behavior checks. The official workflow separately runs the exact source, original assertions and compiler gates.
+- The final test fixture updates passed 193 runtime regression cases, 41 renewed market-isolation and funding cases, and 48 native scanner behavior and preservation checks. The official workflow separately runs the exact source, original assertions and compiler gates.
 - The compiler follow-up passed a fresh 183-case runtime and market separation suite. The moved market modules reported zero TypeScript diagnostics in the API compiler configuration. The previously verified frontend bytes are unchanged by this follow-up.
+- Both hosts retained the pending-order chart and levels through their actual chart callbacks. The updated fixture passed 10 focused checks and keeps the exact historical chart regression in the official suite.
 - Exact market and Standard Futures source witnesses passed for the 117-file successor. The web and admin production builds, Node 22 API bundles, offline startup/authorization and the Paper source package passed.
 - A pre-release production snapshot completed and covers 149 relations. The Futures parity migrations are additive.
 - Private rehearsal restored 149 relations, verified unchanged row digests across 15 relevant relations and preserved 211 original function definitions. Both migration files match the exact published Git source. Production was not used for the rehearsal.
 
 ## Publication and runtime
 
-- Source: 5caccf140a2ac36c48dcca946c82b5619823db13 on main. [Exact production CI](https://github.com/signal0verse/signalverse-main/actions/runs/46464270739)
+- Source: 458ae61f68d8d1645bd33e9a740097956c98e6b7 on main. [Exact production CI](https://github.com/signal0verse/signalverse-main/actions/runs/46470637028)
 - Earlier source revisions were superseded while the market split and inherited fixtures were finalized. [Futures parity](https://github.com/signal0verse/signalverse-main/actions/runs/46438563781) [Initial split](https://github.com/signal0verse/signalverse-main/actions/runs/46451418772)
-- Exact official CI status: in_progress.
 - Last verified executable runtime: cf498906f59b158485c876dc29ab200ee76adc6b. The candidate remains pending release. No live account or order was used as a test.
