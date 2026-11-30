@@ -27,3 +27,10 @@ Recorded at 2026-12-01 02:02 +0800.
 - Exact official CI status: in_progress.
 - Guarded delivery state at this checkpoint: WAITING_FOR_EXACT_CI.
 - Last verified executable runtime: cf498906f59b158485c876dc29ab200ee76adc6b. The candidate remains pending release. No live account or order was used as a test.
+
+## 2026-12-01 release decision
+
+- GitHub completed the sole Production CI attempt for 458ae61f68d8d1645bd33e9a740097956c98e6b7 with a failure. That source remains on main. The mandatory source-preservation and CI checks ran 84 cases, with 79 passes and five failures. [Official job](https://github.com/signal0verse/signalverse-main/actions/runs/46470637028/job/142031796173)
+- One failing check is a chart legend TypeScript diagnostic for payload and verticalAlign. Other failures concern quote cleanup, chart and Telegram callback fixtures, and the expected count of source-preservation witnesses. The mandatory release prerequisite failed.
+- The guarded release stopped at CI. The release workflow was never invoked for this SHA, and production SQL, account and order state were untouched by this request.
+- At 2026-12-01 02:31 UTC+0800, the original native and admin health endpoints answered HTTP 200 on executable cf498906f59b158485c876dc29ab200ee76adc6b. The candidate evidence for market module isolation and Standard Futures policy parity remains pre-release evidence. Expected behavior on the deployed candidate could not be verified.
