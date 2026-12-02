@@ -36,3 +36,8 @@ matched the captured sample, the method details opened, and the chart and
 buttons fit the inspected width. The preview files and verified public candle
 inputs were kept locally. Application source and the deployed product were
 outside this update. No account, trading, Forex, or production action occurred.
+
+The owner requested Latin digits. The updated page retained Persian RTL
+and now shows 35%, 12.5%, and 52.5% with Latin digits. Browser readback
+confirmed Latin digits in the percentages, sample counts, method details,
+and chart while all seven illustrative candles still rendered.
