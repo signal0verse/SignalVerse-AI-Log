@@ -40,3 +40,11 @@ The full fifth [official isolated run](https://github.com/signal0verse/signalver
 The fifth run passed the routing/source-preservation gate and then failed one historical assertion in the full Futures confirmation gate. That assertion directly reads the first heading of the handoff file. The Market release note was moved past the first existing handoff section with both the historical heading and footer retained. There was no code change to Futures, Spot, or analysis, and the exact assertion is unchanged. The 30 focused Outlook, Market, News and VIP checks passed after the correction.
 
 [Official retest](https://github.com/signal0verse/signalverse-main/actions/runs/48494409031) was dispatched for `f0542d02d77427646f58041ddef5a25ba3f83749` under release-control commit `405c6dc5d552b7a36310529f861881643c37bd13`. The package still differs from the deployed native version in exactly 17 paths and the local archive measures 8,378,888 bytes. At this checkpoint no native activation has happened.
+
+
+## Production activation evidence
+
+- Native Market and News and their two Admin Dashboard access switches are active at `f0542d02d77427646f58041ddef5a25ba3f83749`.
+- [Official CI](https://github.com/signal0verse/signalverse-main/actions/runs/48494409031), [immutable artifact preparation](https://github.com/signal0verse/signalverse-main/actions/runs/48583303778) and [Guard-authorized Production Release](https://github.com/signal0verse/signalverse-main/actions/runs/48591037487) all succeeded. The entire retained Git archive was verified by blob, mode and digest. The server-only read-only snapshot and isolated restore completed with zero migrations. The independent Guard confirmation was consumed.
+- Live native and admin health returned 200. Anonymous access to the two content gates returned Market 200 and News 200. The admin setting rejects anonymous access and both switches are in the active web assets. Live CoinMarketCap quotes available: True. News items returned: 12.
+- The one-time GitHub intake and temporary server coordinator condition are closed.
