@@ -14,3 +14,10 @@ The shared release-control changes are separately committed on main at `c6fbd361
 - The first two official runs [48465358339](https://github.com/signal0verse/signalverse-main/actions/runs/48465358339) and [48466637861](https://github.com/signal0verse/signalverse-main/actions/runs/48466637861) stopped on predecessor scope assertions. The test-only successor admits the exact Market patch in the historical source readers without changing the current product or removing those assertions.
 - The current successor passes the explicit 19-path scope check and its local source archive is 8,378,440 bytes, below the unchanged receiver limit. Official CI and the immutable retained artifact need separate confirmation.
 - The live native release remained `7c8e4db3fdcbffb6a921eacf27ac7eefc7f084cb`. This checkpoint includes no live release, database migration, exchange operation, or change to any user's membership/settings.
+
+
+## Stylesheet isolation follow-up
+
+The third isolated run [48467317741](https://github.com/signal0verse/signalverse-main/actions/runs/48467317741) confirmed that the historical Telegram workspace scope expects the exact shared stylesheet. The Market dashboard now imports its own unchanged stylesheet from the component. The shared index stylesheet is byte-identical to the live version. The normal Vite application and admin builds succeeded, and the built application CSS contains the Market dashboard styles. All 19 focused tests passed again.
+
+The current isolated candidate is `c4565c7c1bbf465bd43bc7963dc1d7d059058965`. It differs from the live version in 17 paths, including two test-only scope files. The archive is 8,378,687 bytes locally and its embedded identity matches. The five-path release-control commit is `7df97c888adf3616dc086e3e6357f09d4531eed5`. The local predecessor test passed beyond the prior stylesheet assertion and then stopped on the Windows Python timeout in an existing historical decoder. The official Linux run remains the release authority.
