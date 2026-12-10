@@ -21,3 +21,8 @@ The shared release-control changes are separately committed on main at `c6fbd361
 The third isolated run [48467317741](https://github.com/signal0verse/signalverse-main/actions/runs/48467317741) confirmed that the historical Telegram workspace scope expects the exact shared stylesheet. The Market dashboard now imports its own unchanged stylesheet from the component. The shared index stylesheet is byte-identical to the live version. The normal Vite application and admin builds succeeded, and the built application CSS contains the Market dashboard styles. All 19 focused tests passed again.
 
 The current isolated candidate is `c4565c7c1bbf465bd43bc7963dc1d7d059058965`. It differs from the live version in 17 paths, including two test-only scope files. The archive is 8,378,687 bytes locally and its embedded identity matches. The five-path release-control commit is `7df97c888adf3616dc086e3e6357f09d4531eed5`. The local predecessor test passed beyond the prior stylesheet assertion and then stopped on the Windows Python timeout in an existing historical decoder. The official Linux run remains the release authority.
+
+
+## Official pipeline resumed
+
+The fourth [official Linux run](https://github.com/signal0verse/signalverse-main/actions/runs/48468789854) started on an isolated disposable runner. Its verified source is the stylesheet-isolated candidate above. Read-only CoinMarketCap preflight from the application host returned HTTP 200 with actual data for all three existing target endpoints (global metrics, ranked list, and Fear & Greed). No provider credential or provider data appears in this report. The independent packaging, private restore, Guard and delivery stages remain conditional on documented official CI success.
