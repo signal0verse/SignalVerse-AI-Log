@@ -26,3 +26,10 @@ The current isolated candidate is `c4565c7c1bbf465bd43bc7963dc1d7d059058965`. It
 ## Official pipeline resumed
 
 The fourth [official Linux run](https://github.com/signal0verse/signalverse-main/actions/runs/48468789854) started on an isolated disposable runner. Its verified source is the stylesheet-isolated candidate above. Read-only CoinMarketCap preflight from the application host returned HTTP 200 with actual data for all three existing target endpoints (global metrics, ranked list, and Fear & Greed). No provider credential or provider data appears in this report. The independent packaging, private restore, Guard and delivery stages remain conditional on documented official CI success.
+
+
+## Historical test registration follow-up
+
+The fourth run passed the predecessor gate and reached the checked-Git routing/source preservation suite. That suite rejected the new paths in historical inventory and counted a third direct filesystem witness. Market now registers its exact approved paths with the existing historical projectors and uses the same two full filesystem witnesses. The two files added for this follow-up are CI-only and all Market, News, UI and access behavior stays identical to the fourth candidate.
+
+The full fifth [official isolated run](https://github.com/signal0verse/signalverse-main/actions/runs/48473833414) checks `e513bf1c2dde8e67c498113352fe6fd7a5fdc8ae` through release-control commit `40ec11c5a3dfdb990cf252f1f6efae07a182aefb`. The exact release scope remains 17 paths. The local committed archive now measures 8,378,748 bytes. The live candidate is still pending official success, independent artifact verification and activation.
