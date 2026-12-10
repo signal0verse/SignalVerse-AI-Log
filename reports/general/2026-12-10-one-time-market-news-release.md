@@ -30,6 +30,13 @@ The fourth [official Linux run](https://github.com/signal0verse/signalverse-main
 
 ## Historical test registration follow-up
 
-The fourth run passed the predecessor gate and reached the checked-Git routing/source preservation suite. That suite rejected the new paths in historical inventory and counted a third direct filesystem witness. Market now registers its exact approved paths with the existing historical projectors and uses the same two full filesystem witnesses. The two files added for this follow-up are CI-only and all Market, News, UI and access behavior stays identical to the fourth candidate.
+The fourth run passed the predecessor gate and reached the checked-Git routing/source preservation suite. That suite rejected the new paths in historical inventory and counted a third direct filesystem witness. Market now registers its exact approved paths with the existing historical projectors and uses the same two full filesystem witnesses. The two files adjusted for this follow-up are CI-only and all Market, News, UI and access behavior stays identical to the fourth candidate.
 
 The full fifth [official isolated run](https://github.com/signal0verse/signalverse-main/actions/runs/48473833414) checks `e513bf1c2dde8e67c498113352fe6fd7a5fdc8ae` through release-control commit `40ec11c5a3dfdb990cf252f1f6efae07a182aefb`. The exact release scope remains 17 paths. The local committed archive now measures 8,378,748 bytes. The live candidate is still pending official success, independent artifact verification and activation.
+
+
+## Historical handoff heading follow-up
+
+The fifth run passed the routing/source-preservation gate and then failed one historical assertion in the full Futures confirmation gate. That assertion directly reads the first heading of the handoff file. The Market release note was moved past the first existing handoff section with both the historical heading and footer retained. There was no code change to Futures, Spot, or analysis, and the exact assertion is unchanged. The 30 focused Outlook, Market, News and VIP checks passed after the correction.
+
+[Official retest](https://github.com/signal0verse/signalverse-main/actions/runs/48494409031) was dispatched for `f0542d02d77427646f58041ddef5a25ba3f83749` under release-control commit `405c6dc5d552b7a36310529f861881643c37bd13`. The package still differs from the deployed native version in exactly 17 paths and the local archive measures 8,378,888 bytes. At this checkpoint no native activation has happened.
