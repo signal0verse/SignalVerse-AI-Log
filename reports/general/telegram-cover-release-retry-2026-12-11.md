@@ -30,3 +30,8 @@ The live bot was still running f84d18e8065ee049028a5d1e4527cec624875ed4. The exa
 ### 21:58 Malaysia checkpoint
 
 The official rerun had 34 successful stages and no recorded failures. The admin reader regression stage had not started. In a separate local check on the exact source commit, both Vite builds succeeded and all 14 production-style server API bundles were generated. The source checkout remained clean. The live predecessor and pending deployment guard were verified again. The Telegram checks still await activation.
+
+
+### 22:22 Malaysia timing review
+
+The current official job started about three minutes after dispatch. It had 43 successful stages with no recorded failure at the checkpoint. The Git/source-preservation regression took 75.2 minutes, and the existing Spot scanner/chart regression took 35.4 minutes. The former took 36.0 minutes on the previous four-CPU runner. This run uses the standard two-CPU isolated runner after the faster profile failed the retained host-memory requirement. The Spot setup regression group took 116.5 minutes on the third run and is still ahead in the current schedule. The three earlier failed jobs account for approximately six hours and forty minutes of CI execution before this run. The active production SHA was still the predecessor.
