@@ -35,3 +35,10 @@ The official rerun had 34 successful stages and no recorded failures. The admin 
 ### 22:22 Malaysia timing review
 
 The current official job started about three minutes after dispatch. It had 43 successful stages with no recorded failure at the checkpoint. The Git/source-preservation regression took 75.2 minutes, and the existing Spot scanner/chart regression took 35.4 minutes. The former took 36.0 minutes on the previous four-CPU runner. This run uses the standard two-CPU isolated runner after the faster profile failed the retained host-memory requirement. The Spot setup regression group took 116.5 minutes on the third run and is still ahead in the current schedule. The three earlier failed jobs account for approximately six hours and forty minutes of CI execution before this run. The active production SHA was still the predecessor.
+
+
+### Supplemental media checks and CPU decision
+
+The installed Podman supports a temporary live CPU quota update. The current CI container remained at its validated two-CPU quota. At the active-step measurement it averaged 1.12 CPUs with no quota throttling in 150 periods. The server has six CPUs shared with production, and the observed memory reserve stayed below the reviewed fast-profile threshold at the decision point. The official job was not restarted.
+
+A separate Google Colab CPU runtime completed five synthetic MP4 checks: a valid H.264 video decoded, and truncated, mislabeled, damaged-header and oversized files were rejected by the independent format check. The public Telegram bot destination responded successfully. Colab received HTTP 403 for all six staged cover URLs, so no production video was decoded there. An independent workstation request returned HTTP 206, video/mp4 and exactly 32 bytes for each of the six URLs. Each original file separately passed the size, MP4 structure and expected hash-prefix check. No private repository source, credentials or database data were used in Colab. These supplemental checks do not count as official CI or prove the live Telegram upload or inline button.
