@@ -25,3 +25,8 @@ Candidate 381fa51455183686f7e99b461275543cfdb02f16 explicitly returns the existi
 The full official rerun is active on the isolated standard runner. The faster profile did not meet the host memory reserve check. https://github.com/signal0verse/signalverse-main/actions/runs/48766490820
 
 The live bot was still running f84d18e8065ee049028a5d1e4527cec624875ed4. The exact-SHA release controller and the public post observer are running. Live video upload and the new inline button remain pending until activation.
+
+
+### 21:58 Malaysia checkpoint
+
+The official rerun had 34 successful stages and no recorded failures. The admin reader regression stage had not started. In a separate local check on the exact source commit, both Vite builds succeeded and all 14 production-style server API bundles were generated. The source checkout remained clean. The live predecessor and pending deployment guard were verified again. The Telegram checks still await activation.
