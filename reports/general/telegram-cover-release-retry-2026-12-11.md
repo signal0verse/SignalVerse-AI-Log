@@ -14,3 +14,14 @@
 Candidate commit: 61f4ff93db66668eee96858941d84973de609c15. One-time coordinator commit: c87bc315a6ff95c2f1567e25bf022f5c62e11259. The 12-file declared scope was verified against the active predecessor. The candidate archive was checked against the existing size limit. The private cold-restore receipt for 159 relations was independently rebound to the exact documentation-and-verification change.
 
 The active deployment at this checkpoint was f84d18e8065ee049028a5d1e4527cec624875ed4. The guarded controller is waiting for successful official CI, byte-for-byte artifact verification and independent approval restricted to the candidate. The Telegram admin video-upload check and the published inline-button check remain pending.
+
+
+## Fourth validation attempt
+
+The third official run finished with 49 successful workflow steps. The Spot setup regression group passed 1,296 of 1,298 assertions. Both failures occurred in the extracted admin settings reader, which did not load the new helper for projecting video settings. The release audit stopped before delivery.
+
+Candidate 381fa51455183686f7e99b461275543cfdb02f16 explicitly returns the existing 12 video preference fields within the admin settings reader. The change preserves the previous response contract, trading, and access settings. Relative to the third candidate, only the admin response and its exact source proof changed. The original 12-path release scope still applies. Forty-six focused checks passed locally, including both regression cases. The official packager produced 8,385,196 bytes and verified the embedded source commit. The prior private 159-relation restore receipt was verified and rebound to the read-only admin response change.
+
+The full official rerun is active on the isolated standard runner. The faster profile did not meet the host memory reserve check. https://github.com/signal0verse/signalverse-main/actions/runs/48766490820
+
+The live bot was still running f84d18e8065ee049028a5d1e4527cec624875ed4. The exact-SHA release controller and the public post observer are running. Live video upload and the new inline button remain pending until activation.
