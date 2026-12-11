@@ -53,3 +53,10 @@ The official run continued on the same job and had 47 successful stages at the 2
 The subsequent readiness check confirmed the same official job at 47 completed stages. The active Spot setup regression began at 22:32 Malaysia time. Comparable runs spent about 112 to 116 minutes in that group. The production predecessor was still active and the one-use approval had not been issued.
 
 At 23:04 Malaysia time, 47 steps had passed and the same regression was about 32 minutes into execution. In the comparable successful production run, this step took 112 minutes and the remaining steps took 113 minutes. That comparison suggests about three to four hours for this official run to finish if it progresses similarly, with artifact preparation, guarded delivery and live Telegram verification still separate.
+
+
+### Full-run timing comparison with Colab
+
+The existing Colab CPU runtime reported two visible and effective vCPUs and 12.67 GiB of RAM. The official runner is capped at two vCPUs. The comparable completed server CI job, run 48094167409, took 7 hours, 25 minutes, and 21 seconds. The latest successful artifact-preparation and delivery runs took 1 minute 36 seconds and 3 minutes 31 seconds respectively, excluding the wait between them and live verification. Combining those job durations yields about 7 hours and 30 minutes of execution.
+
+Colab and the server have equal measured vCPU counts. A model based only on vCPU count at equal per-core and disk performance predicts no numerical speedup. A full run on Colab was not measured. This comparison did not change the official runner or production.
