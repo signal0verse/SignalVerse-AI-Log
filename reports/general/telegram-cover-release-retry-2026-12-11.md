@@ -42,3 +42,10 @@ The current official job started about three minutes after dispatch. It had 43 s
 The installed Podman supports a temporary live CPU quota update. The current CI container remained at its validated two-CPU quota. At the active-step measurement it averaged 1.12 CPUs with no quota throttling in 150 periods. The server has six CPUs shared with production, and the observed memory reserve stayed below the reviewed fast-profile threshold at the decision point. The official job was not restarted.
 
 A separate Google Colab CPU runtime completed five synthetic MP4 checks: a valid H.264 video decoded, and truncated, mislabeled, damaged-header and oversized files were rejected by the independent format check. The public Telegram bot destination responded successfully. Colab received HTTP 403 for all six staged cover URLs, so no production video was decoded there. An independent workstation request returned HTTP 206, video/mp4 and exactly 32 bytes for each of the six URLs. Each original file separately passed the size, MP4 structure and expected hash-prefix check. No private repository source, credentials or database data were used in Colab. These supplemental checks do not count as official CI or prove the live Telegram upload or inline button.
+
+
+### Original videos verified in Colab
+
+The six owner-provided originals were uploaded to a temporary Colab runtime directory. Each uploaded file matched the local SHA-256 and byte length. All six passed the MP4 format check and complete FFmpeg decoding: Market FA and EN, News FA and EN, and Prediction FA and EN. Each file was H.264, 1,024 by 592 pixels, yuv420p and 5.04 seconds, with 121 decoded video frames and no decoding errors. The temporary Colab files and workstation staging copies were removed and the original files remained intact.
+
+The official run continued on the same job and had 47 successful stages at the 22:50 Malaysia checkpoint. Its Spot setup regression group was in progress. Video decoding in Colab is supplemental evidence and does not exercise the production Telegram admin upload or channel publishing.
