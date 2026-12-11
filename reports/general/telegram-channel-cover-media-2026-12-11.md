@@ -45,7 +45,7 @@ The service could not write to its configured cover directory because that speci
 - Production service health and a write probe in the running service namespace passed.
 - Both market covers displayed in the live panel. All six MP4 endpoints returned HTTP 206 with the requested bytes.
 - Browser file-chooser automation could not complete the live UI upload test.
-- The exact candidate branch was submitted to GitHub production CI for branch validation. The branch run cannot authorize production delivery under the normal main-push release rule.
+- The unchanged historical source gate rejected the new candidate because it pins the previous scoped release to its original parent. The normal release accepts successful main-push CI only. The queued diagnostic branch run was withdrawn so it would not consume the shared runner.
 
 ## Build Result
 
