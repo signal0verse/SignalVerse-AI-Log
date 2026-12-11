@@ -22,7 +22,7 @@ The candidate contains the Telegram media change and a verified historical sourc
 - Created matching welcome covers using the built-in image generator and updated the two welcome cover settings.
 - Verified the new Persian and English previews in the live Telegram admin panel. Both previous reusable files are still available for rollback.
 - Started the official suite with the reviewed workflow on the isolated server. The first historical source-preservation check passed.
-- Started the private backup and cold-restore rehearsal. The backup completed.
+- Completed the private core backup and cold restore. The restored catalog matched 159 relations.
 - Prepared a bounded release controller that requires successful official CI, an independently verified archive, and an exact one-use approval before delivery.
 
 ## Checks
@@ -33,4 +33,4 @@ The candidate contains the Telegram media change and a verified historical sourc
 
 ## Remaining work
 
-The official run and restore rehearsal are still in progress. A software deployment or live publishing verification has not yet been recorded.
+The official run is still in progress. A software deployment or live publishing verification has not yet been recorded.
