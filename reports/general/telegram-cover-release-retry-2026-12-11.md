@@ -51,3 +51,5 @@ The six owner-provided originals were uploaded to a temporary Colab runtime dire
 The official run continued on the same job and had 47 successful stages at the 22:50 Malaysia checkpoint. Its Spot setup regression group was in progress. Video decoding in Colab is supplemental evidence and does not exercise the production Telegram admin upload or channel publishing.
 
 The subsequent readiness check confirmed the same official job at 47 completed stages. The active Spot setup regression began at 22:32 Malaysia time. Comparable runs spent about 112 to 116 minutes in that group. The production predecessor was still active and the one-use approval had not been issued.
+
+At 23:04 Malaysia time, 47 steps had passed and the same regression was about 32 minutes into execution. In the comparable successful production run, this step took 112 minutes and the remaining steps took 113 minutes. That comparison suggests about three to four hours for this official run to finish if it progresses similarly, with artifact preparation, guarded delivery and live Telegram verification still separate.
